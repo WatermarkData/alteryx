@@ -1,0 +1,2266 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2022.1">
+  <Nodes>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="95">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+        <Position x="1614" y="762" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Test Single Workflow</AnnotationText>
+          <DefaultAnnotationText>Test Single Workflow
+Test Single Workflow</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="96">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="1626" y="870" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Enable/Disable Container from Question</AnnotationText>
+          <DefaultAnnotationText>Enable/Disable Container from Question
+Enable/Disable Container from Question</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="97">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="102" y="822" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Enable/Disable Container from Question</AnnotationText>
+          <DefaultAnnotationText>Enable/Disable Container from Question
+Enable/Disable Container from Question</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="99">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="101">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+        <Position x="90" y="714" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Test Multiple Workflows</AnnotationText>
+          <DefaultAnnotationText>Test Multiple Workflows
+Test Multiple Workflows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="102">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.LabelGroup.LabelGroup">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="103">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.LabelGroup.LabelGroup">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.FileBrowse.FileBrowse">
+        <Position x="414" y="666" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Select Workflow to Test</AnnotationText>
+          <DefaultAnnotationText>Select Workflow to Test
+Select Workflow to Test</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="78">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.FolderBrowse.FolderBrowse">
+        <Position x="1818" y="774" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Select Folder of Workflows</AnnotationText>
+          <DefaultAnnotationText>Select Folder of Workflows
+Select Folder of Workflows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="81">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="426" y="786" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText>Update Value
+Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="1830" y="870" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText>Update Value
+Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="108">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.CheckBoxGroup.CheckBoxGroup">
+        <Position x="2022" y="774" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Include SubDirectories</AnnotationText>
+          <DefaultAnnotationText>Include SubDirectories
+Include SubDirectories</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="109">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="2010" y="870" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText>Update Value
+Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="113">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="54" y="54" width="1104" height="84" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>Can Tableau Prep/Builder replace Alteryx Workflow(s)</Text>
+          <Font name="Segoe UI" size="18" style="0" />
+          <TextColor name="White" />
+          <FillColor r="13" g="35" b="69" />
+          <Shape shape="0" />
+          <Justification Justification="0" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="114">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="666" y="66" width="480" height="60" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>This analytic application extrapolates alteryx workflow tools and compares them to Tableau Prep/Builder capabilities to determine how likely an alteryx workflow can be replaced by Prep/Builder</Text>
+          <Font name="Segoe UI" size="9" style="0" />
+          <TextColor name="White" />
+          <FillColor r="111" g="111" b="111" />
+          <Shape shape="3" />
+          <Justification Justification="0" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="134">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="953" y="485" width="158" height="133" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 134</Caption>
+          <Style TextColor="#314c4a" FillColor="#ffff41" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="14">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="978" y="534" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="25" />
+              <Fields>
+                <Field name="AlteryxToolEQ" />
+                <Field name="PrepTool" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>TextInput</c>
+                  <c>Input</c>
+                </r>
+                <r>
+                  <c>DbFileInput</c>
+                  <c>Input</c>
+                </r>
+                <r>
+                  <c>AlteryxSelect</c>
+                  <c>Modify</c>
+                </r>
+                <r>
+                  <c>DbFileOutput</c>
+                  <c>Output</c>
+                </r>
+                <r>
+                  <c>Tableau</c>
+                  <c>Output</c>
+                </r>
+                <r>
+                  <c>Formula</c>
+                  <c>Formula</c>
+                </r>
+                <r>
+                  <c>Join</c>
+                  <c>Join</c>
+                </r>
+                <r>
+                  <c>Sort</c>
+                  <c>Sort</c>
+                </r>
+                <r>
+                  <c>Unique</c>
+                  <c>Unique</c>
+                </r>
+                <r>
+                  <c>Filter</c>
+                  <c>Filter</c>
+                </r>
+                <r>
+                  <c>BrowseV2</c>
+                  <c>View</c>
+                </r>
+                <r>
+                  <c>Arrange</c>
+                  <c>Arrange</c>
+                </r>
+                <r>
+                  <c>DateTime</c>
+                  <c>DateTime</c>
+                </r>
+                <r>
+                  <c>MakeGroup</c>
+                  <c>Group</c>
+                </r>
+                <r>
+                  <c>Cleanse.yxmc</c>
+                  <c>Clean</c>
+                </r>
+                <r>
+                  <c>DateTimeNow.yxmc</c>
+                  <c>DateNow</c>
+                </r>
+                <r>
+                  <c>PublishToTableauServer</c>
+                  <c>Publish to Tableau Server</c>
+                </r>
+                <r>
+                  <c>Transpose</c>
+                  <c>Pivot</c>
+                </r>
+                <r>
+                  <c>CrossTab</c>
+                  <c>Pivot</c>
+                </r>
+                <r>
+                  <c>Union</c>
+                  <c>Union</c>
+                </r>
+                <r>
+                  <c>RecordID</c>
+                  <c>Row_Number</c>
+                </r>
+                <r>
+                  <c>TextToColumns</c>
+                  <c>Split</c>
+                </r>
+                <r>
+                  <c>MultiFieldFormula</c>
+                  <c>Formula</c>
+                </r>
+                <r>
+                  <c>JoinMultiple</c>
+                  <c>Join</c>
+                </r>
+                <r>
+                  <c>FindReplace</c>
+                  <c>Replace</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="94">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="196" y="952" width="1405" height="400" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Single File/Workflow</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="82">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="1470" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File FileFormat="19" MaxRecords="">\BestSingleFileAnalysis.yxdb</File>
+              <Passwords />
+              <FormatSpecificOptions>
+                <NoSpatialIndex>False</NoSpatialIndex>
+                <SaveSource>True</SaveSource>
+                <WriteCompatibleVersion>False</WriteCompatibleVersion>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>BestSingleFileAnalysis.yxdb</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+        <Node ToolID="83">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="714" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="AlteryxToolEQ" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="AlteryxTool" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="True" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_PrepTool" selected="True" input="Left_" />
+                    <SelectField field="Left_   AlteryxToolEQ   " selected="True" input="Left_" />
+                    <SelectField field="Right_ToolName" selected="False" input="Right_" />
+                    <SelectField field="Right_AlteryxTool" selected="True" input="Right_" />
+                    <SelectField field="Right_ToolType" selected="True" input="Right_" />
+                    <SelectField field="Right_Field_1" selected="True" input="Right_" />
+                    <SelectField field="Right_Count" selected="True" input="Right_" />
+                    <SelectField field="Right_MacroName" selected="False" input="Right_" />
+                    <SelectField field="Right_Workflow Name" selected="True" input="Right_" />
+                    <SelectField field="Left_AlteryxToolEQ   " selected="True" input="Left_" />
+                    <SelectField field="Right_Workflow" selected="True" input="Right_" />
+                    <SelectField field="Right_AlteryxToolCount" selected="True" rename="Right_AlteryxToolCount" input="Right_" />
+                    <SelectField field="Right_FilePath" selected="True" input="Right_" />
+                    <SelectField field="Right_SecondCount" selected="True" input="Right_" />
+                    <SelectField field="Left_AlteryxToolEQ" selected="True" input="Left_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+              <SortInfo noProgress="True">
+                <Field field="AlteryxToolEQ" />
+              </SortInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="AlteryxToolEQ" order="" />
+              </SortInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+              <SortInfo noProgress="True">
+                <Field field="AlteryxTool" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="84">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1002" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then &quot;No&quot; Else &quot;Yes&quot; ENDIF" field="Can Prep" size="1073741823" type="V_WString" />
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then [ToolCount] Else 0 ENDIF" field="ToolCountNotRep" size="4" type="Int32" />
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then 0 Else [ToolCount]  ENDIF" field="ToolCountReplaceable" size="4" type="Int32" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Can Prep = IF IsNull([AlteryxToolEQ]) Then "No" Else "Yes" ENDIF
+ToolCountNotRep...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolCount" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Can Prep" size="1073741823" source="Formula: IF IsNull([AlteryxToolEQ]) Then &quot;No&quot; Else &quot;Yes&quot; ENDIF" type="V_WString" />
+                <Field name="ToolCountNotRep" source="Formula: IF IsNull([AlteryxToolEQ]) Then [ToolCount] Else 0 ENDIF" type="Int32" />
+                <Field name="ToolCountReplaceable" source="Formula: IF IsNull([AlteryxToolEQ]) Then 0 Else [ToolCount]  ENDIF" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="85">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="594" y="1050" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" field="AlteryxTool" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>AlteryxTool = IF Contains([AlteryxTool],"PublishToTableauServer") THEN 'PublishT...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="86">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="834" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <AutoResetMode>ByName</AutoResetMode>
+              <MultiMetaInfo>
+                <MetaInfo name="#1">
+                  <RecordInfo>
+                    <Field name="PrepTool" size="25" source="TextInput:" type="V_String" column="1" />
+                    <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" column="2" />
+                    <Field name="ToolType" size="1073741823" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_WString" column="3" />
+                    <Field name="Field_1" size="5000" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_String" column="4" />
+                    <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" column="5" />
+                    <Field name="Workflow Name" size="21" source=" (BatchMacro) (BatchMacro)" type="V_String" column="6" />
+                    <Field name="FilePath" size="1073741823" source="Formula: &quot;D:\Alteryx\Gallery Download Analysis\Mike Reynolds\Workflows to test\The Ultimate Workflow.yxmd&quot; (BatchMacro) (BatchMacro)" type="V_WString" column="7" />
+                    <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" column="8" />
+                  </RecordInfo>
+                </MetaInfo>
+                <MetaInfo name="#2">
+                  <RecordInfo>
+                    <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" column="2" />
+                    <Field name="ToolType" size="1073741823" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_WString" column="3" />
+                    <Field name="Field_1" size="5000" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_String" column="4" />
+                    <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" column="5" />
+                    <Field name="Workflow Name" size="21" source=" (BatchMacro) (BatchMacro)" type="V_String" column="6" />
+                    <Field name="FilePath" size="1073741823" source="Formula: &quot;D:\Alteryx\Gallery Download Analysis\Mike Reynolds\Workflows to test\The Ultimate Workflow.yxmd&quot; (BatchMacro) (BatchMacro)" type="V_WString" column="7" />
+                    <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_String" column="9" />
+                    <Field name="MacroName" size="1073741823" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro)" type="V_WString" column="10" />
+                  </RecordInfo>
+                </MetaInfo>
+              </MultiMetaInfo>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ManualDelayed</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="87">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1098" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="ToolCount" action="Sum" rename="Total Tools" />
+                <SummarizeField field="ToolCountReplaceable" action="Sum" rename="Total Tools Replaceable" />
+                <SummarizeField field="ToolCountNotRep" action="Sum" rename="Total Tools Not Replaceable" />
+                <SummarizeField field="PrepTool" action="CountDistinctNonNull" rename="Distinct Possible PrepTool Count" />
+                <SummarizeField field="AlteryxTool" action="CountDistinct" rename="Distinct AlteryxTool Count" />
+                <SummarizeField field="Workflow Name" action="GroupBy" rename="Workflow Name" />
+                <SummarizeField field="FilePath" action="GroupBy" rename="FilePath" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Summarize: Sum - ToolCountNotRep" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="88">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1194" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[Total Tools Replaceable]/[Total Tools]" field="% Replaceable by Prep" size="2147483647" type="V_String" />
+                <FormulaField expression="IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" field="Total Tools Not Replaceable" size="8" type="Int64" />
+                <FormulaField expression="IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" field="Can Prep Replace Alteryx" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>% Replaceable by Prep = [Total Tools Replaceable]/[Total Tools]
+Total Tools Not ...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="90">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="414" y="1050" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="5000" field="Record_Length" size="1073741823" type="V_WString" />
+                <FormulaField expression="&quot;C:\Users\C8N2XV\OneDrive - CIGNA\Documents\AYX Gallery Project\XML Flow Analysis\Cigna AYX Server API flow Download.yxmd&quot;" field="File_Path" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Record_Length = 5000
+File_Path = "C:\Users\C8N2XV\OneDrive - CIGNA\Documents\AYX...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Field1" size="6" source="TextInput:" type="String" />
+                <Field name="Record_Length" size="1073741823" source="Formula: 5000" type="V_WString" />
+                <Field name="File_Path" size="1073741823" source="Formula: &quot;C:\Users\C8N2XV\OneDrive - CIGNA\Documents\AYX Gallery Project\XML Flow Analysis\Cigna AYX Server API flow Download.yxmd&quot;" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="91">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="918" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Count" selected="True" rename="ToolCount" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolCount" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="110">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1374" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Workflow Name" selected="True" />
+                <SelectField field="Can Prep Replace Alteryx" selected="True" />
+                <SelectField field="% Replaceable by Prep" selected="True" />
+                <SelectField field="Total Tools" selected="True" />
+                <SelectField field="Total Tools Replaceable" selected="True" />
+                <SelectField field="Total Tools Not Replaceable" selected="True" />
+                <SelectField field="Distinct Possible PrepTool Count" selected="True" />
+                <SelectField field="Distinct AlteryxTool Count" selected="True" />
+                <SelectField field="FilePath" selected="True" />
+                <SelectField field="Prep Can Replace" selected="False" />
+                <SelectField field="FilePath1" selected="False" />
+                <SelectField field="FilePath2" selected="False" />
+                <SelectField field="FilePath3" selected="False" />
+                <SelectField field="FilePath4" selected="False" />
+                <SelectField field="FilePath5" selected="False" />
+                <SelectField field="FilePath6" selected="False" />
+                <SelectField field="FilePath7" selected="False" />
+                <SelectField field="FilePath8" selected="True" rename="Flow ID" />
+                <SelectField field="FilePath9" selected="True" rename="File Name" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Workflow Name" size="34" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="Flow ID" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="File Name" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="127">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1470" y="1206" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\C8N2XV\AppData\Local\Temp\1\Engine_1944_67b851364bc0468c9ec012d141b45a23_\Engine_13896_8c2aac94f7324f84aade5b6a947ee714_.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="130">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1194" y="1206" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\C8N2XV\AppData\Local\Temp\1\Engine_1944_67b851364bc0468c9ec012d141b45a23_\Engine_13896_f4c85b1682d8433caa0df30469867ad1_.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="131">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1098" y="1206" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="PrepTool" order="Ascending" />
+                <Field field="ToolCount" order="Descending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>PrepTool - Ascending
+ToolCount - Descending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolCount" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Can Prep" size="1073741823" source="Formula: IF IsNull([AlteryxToolEQ]) Then &quot;No&quot; Else &quot;Yes&quot; ENDIF" type="V_WString" />
+                <Field name="ToolCountNotRep" source="Formula: IF IsNull([AlteryxToolEQ]) Then [ToolCount] Else 0 ENDIF" type="Int32" />
+                <Field name="ToolCountReplaceable" source="Formula: IF IsNull([AlteryxToolEQ]) Then 0 Else [ToolCount]  ENDIF" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="135">
+          <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+            <Position x="221" y="1001" width="158" height="133" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Caption>Container 135</Caption>
+              <Style TextColor="#314c4a" FillColor="#ffff41" BorderColor="#314c4a" Transparency="25" Margin="25" />
+              <Disabled value="False" />
+              <Folded value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <ChildNodes>
+            <Node ToolID="104">
+              <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+                <Position x="246" y="1050" />
+              </GuiSettings>
+              <Properties>
+                <Configuration>
+                  <NumRows value="1" />
+                  <Fields>
+                    <Field name="Field1" />
+                  </Fields>
+                  <Data>
+                    <r>
+                      <c>Record</c>
+                    </r>
+                  </Data>
+                </Configuration>
+                <Annotation DisplayMode="0">
+                  <Name />
+                  <DefaultAnnotationText />
+                  <Left value="False" />
+                </Annotation>
+                <MetaInfo connection="Output">
+                  <RecordInfo>
+                    <Field name="Field1" size="6" source="TextInput:" type="String" />
+                  </RecordInfo>
+                </MetaInfo>
+              </Properties>
+              <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+            </Node>
+          </ChildNodes>
+        </Node>
+        <Node ToolID="144">
+          <GuiSettings>
+            <Position x="510" y="1050" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Value name="ControlParams"><![CDATA[Control Parameter (31)=File_Path
+Control Parameter (33)=Record_Length
+]]></Value>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name>MT_AnalyzeAlteryxM_0.3 (137)</Name>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output35">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="34" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings Macro=".\MT_AnalyzeAlteryxM_0.3.yxmc" />
+        </Node>
+        <Node ToolID="146">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="1278" y="1038" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>FilePath</Field>
+              <ErrorHandling>Last</ErrorHandling>
+              <RootName>FilePath</RootName>
+              <Delimeters value="\" />
+              <NumFields value="9" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="34" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath1" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath2" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath3" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath4" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath5" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath6" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath7" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath8" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath9" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="80">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="1780" y="1000" width="1452" height="358" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Multiple Files/Workflows</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="True" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="15">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="2298" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="AlteryxToolEQ" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="AlteryxTool" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="True" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_PrepTool" selected="True" input="Left_" />
+                    <SelectField field="Left_   AlteryxToolEQ   " selected="True" input="Left_" />
+                    <SelectField field="Right_ToolName" selected="False" input="Right_" />
+                    <SelectField field="Right_AlteryxTool" selected="True" input="Right_" />
+                    <SelectField field="Right_ToolType" selected="True" input="Right_" />
+                    <SelectField field="Right_Field_1" selected="True" input="Right_" />
+                    <SelectField field="Right_Count" selected="True" input="Right_" />
+                    <SelectField field="Right_MacroName" selected="False" input="Right_" />
+                    <SelectField field="Right_Workflow Name" selected="True" input="Right_" />
+                    <SelectField field="Left_AlteryxToolEQ   " selected="True" input="Left_" />
+                    <SelectField field="Right_Workflow" selected="True" input="Right_" />
+                    <SelectField field="Right_AlteryxToolCount" selected="True" rename="Right_AlteryxToolCount" input="Right_" />
+                    <SelectField field="Right_FilePath" selected="True" input="Right_" />
+                    <SelectField field="Right_SecondCount" selected="True" input="Right_" />
+                    <SelectField field="Left_AlteryxToolEQ" selected="True" input="Left_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+              </RecordInfo>
+              <SortInfo noProgress="True">
+                <Field field="AlteryxToolEQ" />
+              </SortInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="AlteryxToolEQ" order="" />
+              </SortInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+              <SortInfo noProgress="True">
+                <Field field="AlteryxTool" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2586" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then &quot;No&quot; Else &quot;Yes&quot; ENDIF" field="Can Prep" size="1073741823" type="V_WString" />
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then [ToolCount] Else 0 ENDIF" field="ToolCountNotRep" size="4" type="Int32" />
+                <FormulaField expression="IF IsNull([AlteryxToolEQ]) Then 0 Else [ToolCount]  ENDIF" field="ToolCountReplaceable" size="4" type="Int32" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Can Prep = IF IsNull([AlteryxToolEQ]) Then "No" Else "Yes" ENDIF
+ToolCountNotRep...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolCount" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Can Prep" size="1073741823" source="Formula: IF IsNull([AlteryxToolEQ]) Then &quot;No&quot; Else &quot;Yes&quot; ENDIF" type="V_WString" />
+                <Field name="ToolCountNotRep" source="Formula: IF IsNull([AlteryxToolEQ]) Then [ToolCount] Else 0 ENDIF" type="Int32" />
+                <Field name="ToolCountReplaceable" source="Formula: IF IsNull([AlteryxToolEQ]) Then 0 Else [ToolCount]  ENDIF" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="18">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2214" y="1098" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" field="AlteryxTool" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>AlteryxTool = IF Contains([AlteryxTool],"PublishToTableauServer") THEN 'PublishT...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="19">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="2418" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="20">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="2670" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="ToolCount" action="Sum" rename="Total Tools" />
+                <SummarizeField field="ToolCountReplaceable" action="Sum" rename="Total Tools Replaceable" />
+                <SummarizeField field="ToolCountNotRep" action="Sum" rename="Total Tools Not Replaceable" />
+                <SummarizeField field="PrepTool" action="CountDistinctNonNull" rename="Distinct Possible PrepTool Count" />
+                <SummarizeField field="AlteryxTool" action="CountDistinct" rename="Distinct AlteryxTool Count" />
+                <SummarizeField field="Workflow Name" action="GroupBy" rename="Workflow Name" />
+                <SummarizeField field="FilePath" action="GroupBy" rename="FilePath" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Summarize: Sum - ToolCountNotRep" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2766" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" field="Total Tools Not Replaceable" size="8" type="Int64" />
+                <FormulaField expression="[Total Tools Replaceable]/[Total Tools]" field="% Replaceable by Prep" size="2147483647" type="V_String" />
+                <FormulaField expression="IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" field="Can Prep Replace Alteryx" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Total Tools Not Replaceable = IF IsNull([Total Tools Not Replaceable]) THEN 0 EL...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="52">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2046" y="1098" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="5000" field="Record_Length" size="1073741823" type="V_WString" />
+                <FormulaField expression="[Directory]+&quot;*.yxmd&quot;" field="Folder" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Record_Length = 5000
+Folder = [Directory]+"*.yxmd"
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Record_Length" size="1073741823" source="Formula: 5000" type="V_WString" />
+                <Field name="Folder" size="1073741823" source="Formula: [Directory]+&quot;*.yxmd&quot;" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="76">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="2502" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Count" selected="True" rename="ToolCount" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="PrepTool" size="25" source="TextInput:" type="V_String" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: IF Contains([AlteryxTool],&quot;PublishToTableauServer&quot;) THEN 'PublishToTableauServer' ELSE [AlteryxTool] ENDIF" type="V_WString" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolCount" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxToolEQ" size="22" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="105">
+          <GuiSettings Plugin="PlotlyCharting">
+            <Position x="2922" y="1194" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ChartingFields>
+                <Traces json:Array="true" xmlns:json="http://james.newtonking.com/projects/json">
+                  <type>bar</type>
+                  <mode>markers</mode>
+                  <xsrc>% Replaceable by Prep</xsrc>
+                  <ysrc>Workflow Name</ysrc>
+                  <hoverinfo>x+y+name</hoverinfo>
+                  <orientation>h</orientation>
+                  <showlegend>false</showlegend>
+                  <name>Replaceable by Prep</name>
+                </Traces>
+                <Layout>
+                  <title>
+                  </title>
+                  <font>
+                    <family>sans-serif</family>
+                    <size>12</size>
+                  </font>
+                  <showlegend>true</showlegend>
+                  <hovermode>closest</hovermode>
+                  <autosize>false</autosize>
+                  <width>700</width>
+                  <height>849</height>
+                  <xaxis>
+                    <range>0</range>
+                    <range>1.0526315789473684</range>
+                    <autorange>true</autorange>
+                    <titlefont>
+                      <size>14</size>
+                    </titlefont>
+                    <tickfont>
+                      <size>13</size>
+                    </tickfont>
+                    <nticks>0</nticks>
+                    <showspikes>false</showspikes>
+                    <type>linear</type>
+                    <showline>false</showline>
+                    <title>% Replaceable</title>
+                    <tickmode>linear</tickmode>
+                    <tick0>0</tick0>
+                    <dtick>1</dtick>
+                  </xaxis>
+                  <yaxis>
+                    <range>-0.5</range>
+                    <range>4.5</range>
+                    <autorange>true</autorange>
+                    <showspikes>false</showspikes>
+                    <title>Click to enter Y axis title</title>
+                    <type>category</type>
+                  </yaxis>
+                  <margin>
+                    <pad>0</pad>
+                    <t>100</t>
+                    <b>80</b>
+                    <l>80</l>
+                    <r>80</r>
+                  </margin>
+                  <titlefont>
+                    <size>17</size>
+                  </titlefont>
+                  <legend>
+                    <font>
+                      <size>12</size>
+                    </font>
+                    <borderwidth>0</borderwidth>
+                  </legend>
+                </Layout>
+              </ChartingFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Chart" size="2147483647" source="Report:Chart:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="ComposerInteractiveCharting" />
+        </Node>
+        <Node ToolID="106">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="3006" y="1194" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\C8N2XV\AppData\Local\Temp\1\Engine_20380_1cc5cedb7401439095f7739fc0ebb9bd_\Engine_13896_cf374b4e9cb04697aec7440e2e3d9693_.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Report</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="107">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="2994" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Workflow Name" selected="True" />
+                <SelectField field="Can Prep Replace Alteryx" selected="True" />
+                <SelectField field="% Replaceable by Prep" selected="True" />
+                <SelectField field="Total Tools" selected="True" />
+                <SelectField field="Total Tools Replaceable" selected="True" />
+                <SelectField field="Total Tools Not Replaceable" selected="True" />
+                <SelectField field="Distinct Possible PrepTool Count" selected="True" />
+                <SelectField field="Distinct AlteryxTool Count" selected="True" />
+                <SelectField field="FilePath" selected="True" />
+                <SelectField field="Prep Can Replace" selected="False" />
+                <SelectField field="FilePath1" selected="False" />
+                <SelectField field="FilePath2" selected="False" />
+                <SelectField field="FilePath3" selected="False" />
+                <SelectField field="FilePath4" selected="False" />
+                <SelectField field="FilePath5" selected="False" />
+                <SelectField field="FilePath6" selected="False" />
+                <SelectField field="FilePath7" selected="False" />
+                <SelectField field="FilePath8" selected="True" rename="Flow ID" />
+                <SelectField field="FilePath9" selected="True" rename="File Name" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Workflow Name" size="35" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="Flow ID" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="File Name" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="136">
+          <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+            <Position x="1805" y="1049" width="250" height="240" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Caption>Container 136</Caption>
+              <Style TextColor="#314c4a" FillColor="#ffff41" BorderColor="#314c4a" Transparency="25" Margin="25" />
+              <Disabled value="False" />
+              <Folded value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <ChildNodes>
+            <Node ToolID="46">
+              <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+                <Position x="1830" y="1098" />
+              </GuiSettings>
+              <Properties>
+                <Configuration>
+                  <Directory>C:\Users\C8N2XV\OneDrive - CIGNA\Documents\AYX Gallery Project\XML Flow Analysis\</Directory>
+                  <FileSpec>*.yxmd</FileSpec>
+                  <IncludeSubDirs value="True" />
+                </Configuration>
+                <Annotation DisplayMode="0">
+                  <Name />
+                  <DefaultAnnotationText>dir C:\Users\C8N2XV\OneDrive - CIGNA\Documents\AYX Gallery Project\XML Flow Analysis\*.yxmd</DefaultAnnotationText>
+                  <Left value="False" />
+                </Annotation>
+              </Properties>
+              <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+            </Node>
+            <Node ToolID="149">
+              <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+                <Position x="1926" y="1098" />
+              </GuiSettings>
+              <Properties>
+                <Configuration>
+                  <Mode>Simple</Mode>
+                  <Simple>
+                    <Operator>NotContains</Operator>
+                    <Field>FileName</Field>
+                    <Operands>
+                      <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                      <DateType>fixed</DateType>
+                      <PeriodDate>2024-01-15 16:19:56</PeriodDate>
+                      <PeriodType>
+                      </PeriodType>
+                      <PeriodCount>0</PeriodCount>
+                      <Operand>.yxdb</Operand>
+                      <StartDate>2024-01-15 16:19:56</StartDate>
+                      <EndDate>2024-01-15 16:19:56</EndDate>
+                    </Operands>
+                  </Simple>
+                </Configuration>
+                <Annotation DisplayMode="0">
+                  <Name />
+                  <DefaultAnnotationText>!Contains([FileName],".yxdb")</DefaultAnnotationText>
+                  <Left value="False" />
+                </Annotation>
+                <MetaInfo connection="True">
+                  <RecordInfo>
+                    <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                    <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                    <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                    <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                    <Field name="CreationTime" source="Directory:" type="DateTime" />
+                    <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                    <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                    <Field name="Size" source="Directory:" type="Int64" />
+                    <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                    <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                    <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                    <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                    <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                    <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                    <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                    <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                    <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                    <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                    <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                  </RecordInfo>
+                </MetaInfo>
+                <MetaInfo connection="False">
+                  <RecordInfo>
+                    <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                    <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                    <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                    <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                    <Field name="CreationTime" source="Directory:" type="DateTime" />
+                    <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                    <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                    <Field name="Size" source="Directory:" type="Int64" />
+                    <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                    <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                    <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                    <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                    <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                    <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                    <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                    <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                    <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                    <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                    <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                  </RecordInfo>
+                </MetaInfo>
+              </Properties>
+              <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+            </Node>
+          </ChildNodes>
+        </Node>
+        <Node ToolID="143">
+          <GuiSettings>
+            <Position x="2118" y="1098" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Value name="ControlParams"><![CDATA[Control Parameter (31)=FullPath
+Control Parameter (33)=Record_Length
+]]></Value>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name>MT_AnalyzeAlteryxM_0.3 (138)</Name>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output35">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from Field_1" name="ToolName" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="ToolType" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Field_1" size="5000" source="Formula: [_CurrentField_]" type="V_String" />
+                <Field name="Count" source="Summarize: Count - Field_1 (BatchMacro) (BatchMacro)" type="Int64" />
+                <Field name="MacroName" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="AlteryxTool" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="FilePath" size="1073741823" source="Formula: [_CurrentField_]" type="V_WString" />
+                <Field name="Workflow Name" size="35" source="Formula: [_CurrentField_]" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings Macro=".\MT_AnalyzeAlteryxM_0.3.yxmc" />
+        </Node>
+        <Node ToolID="145">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="2886" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>FilePath</Field>
+              <ErrorHandling>Last</ErrorHandling>
+              <RootName>FilePath</RootName>
+              <Delimeters value="\" />
+              <NumFields value="9" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Total Tools" source="Summarize: Sum - ToolCount" type="Int64" />
+                <Field name="Total Tools Replaceable" source="Summarize: Sum - ToolCountReplaceable" type="Int64" />
+                <Field name="Total Tools Not Replaceable" source="Formula: IF IsNull([Total Tools Not Replaceable]) THEN 0 ELSE [Total Tools Not Replaceable] ENDIF" type="Int64" />
+                <Field name="Distinct Possible PrepTool Count" source="Summarize: CountDistinctNonNull - PrepTool" type="Int64" />
+                <Field name="Distinct AlteryxTool Count" source="Summarize: CountDistinct - AlteryxTool" type="Int64" />
+                <Field name="Workflow Name" size="35" source="Summarize: GroupBy - Workflow Name" type="V_String" />
+                <Field name="FilePath" size="1073741823" source="Summarize: GroupBy - FilePath" type="V_WString" />
+                <Field name="% Replaceable by Prep" size="2147483647" source="Formula: [Total Tools Replaceable]/[Total Tools]" type="V_String" />
+                <Field name="Can Prep Replace Alteryx" size="1073741823" source="Formula: IF [% Replaceable by Prep] = '1' THEN &quot;Yes&quot; ELSE &quot;No&quot; ENDIF" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath1" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath2" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath3" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath4" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath5" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath6" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath7" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath8" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+                <Field description="TextToColumns: Parsed from FilePath" name="FilePath9" size="1073741823" source="TextToColumns: Parsed from FilePath" type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+                <Field field="Workflow Name" order="Asc" />
+                <Field field="FilePath" order="Asc" />
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+        <Node ToolID="9">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="3102" y="1086" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File FileFormat="19" MaxRecords="">\BestMultipleFileAnalysis.yxdb</File>
+              <Passwords />
+              <FormatSpecificOptions>
+                <NoSpatialIndex>False</NoSpatialIndex>
+                <SaveSource>True</SaveSource>
+                <WriteCompatibleVersion>False</WriteCompatibleVersion>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>BestMultipleFileAnalysis.yxdb</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+        <Node ToolID="147">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="2730" y="1242" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File FileFormat="19" MaxRecords="">\BestMultipleFileToolData.yxdb</File>
+              <Passwords />
+              <FormatSpecificOptions>
+                <NoSpatialIndex>False</NoSpatialIndex>
+                <SaveSource>True</SaveSource>
+                <WriteCompatibleVersion>False</WriteCompatibleVersion>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>BestMultipleFileToolData.yxdb</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection name="#1">
+      <Origin ToolID="95" Connection="Question" />
+      <Destination ToolID="96" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="96" Connection="Action" />
+      <Destination ToolID="80" Connection="Action" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="97" Connection="Action" />
+      <Destination ToolID="94" Connection="Action" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="101" Connection="Question" />
+      <Destination ToolID="97" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="12" Connection="Question" />
+      <Destination ToolID="81" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="78" Connection="Question" />
+      <Destination ToolID="7" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="81" Connection="Action" />
+      <Destination ToolID="90" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="104" Connection="Output" />
+      <Destination ToolID="90" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="7" Connection="Action" />
+      <Destination ToolID="46" Connection="Action" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="109" Connection="Action" />
+      <Destination ToolID="46" Connection="Action" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="108" Connection="Question" />
+      <Destination ToolID="109" Connection="Question" />
+    </Connection>
+    <Connection Wireless="True">
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="15" Connection="Right" />
+    </Connection>
+    <Connection Wireless="True">
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="83" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="85" Connection="Output" />
+      <Destination ToolID="83" Connection="Right" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="83" Connection="Join" />
+      <Destination ToolID="86" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="83" Connection="Right" />
+      <Destination ToolID="86" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="84" Connection="Output" />
+      <Destination ToolID="87" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="84" Connection="Output" />
+      <Destination ToolID="131" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="86" Connection="Output" />
+      <Destination ToolID="91" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="87" Connection="Output" />
+      <Destination ToolID="88" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="88" Connection="Output" />
+      <Destination ToolID="146" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="90" Connection="Output" />
+      <Destination ToolID="144" Connection="Control" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="91" Connection="Output" />
+      <Destination ToolID="84" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="110" Connection="Output" />
+      <Destination ToolID="82" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="110" Connection="Output" />
+      <Destination ToolID="127" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="131" Connection="Output" />
+      <Destination ToolID="130" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="144" Connection="Output35" />
+      <Destination ToolID="85" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="146" Connection="Output" />
+      <Destination ToolID="110" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="15" Connection="Join" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="15" Connection="Right" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="147" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="76" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="105" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="145" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="52" Connection="Output" />
+      <Destination ToolID="143" Connection="Control" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="76" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="105" Connection="Output" />
+      <Destination ToolID="106" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="107" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="Output" />
+      <Destination ToolID="149" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="149" Connection="True" />
+      <Destination ToolID="52" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="143" Connection="Output35" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="145" Connection="Output" />
+      <Destination ToolID="107" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>File Browse (12)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Folder Browse (78)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (95)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (101)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Check Box (108)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>MT_Alteryx to Prep Analysis Best</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="0a2c9aa5-2f42-45f9-84c8-ebcbdf973066" />
+      <Telemetry>
+        <PreviousWorkflowId value="a9e8eaf3-871b-4991-b550-6cf6f9961b40" />
+        <OriginWorkflowId value="556088ee-5ba2-40c5-8113-e20687763d6d" />
+      </Telemetry>
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="7" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="False" />
+              <Destination>46/Directory</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="81" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>C:\temp\Workflows to test\The Ultimate Workflow.yxmd</ReplaceText>
+              <Destination>90/FormulaFields/FormulaField[@field='File_Path']/@expression</Destination>
+            </Action>
+            <Action>
+              <Type>Dynamic</Type>
+              <Description />
+              <ToolId value="96" />
+              <Expression>{{INPUT}}</Expression>
+              <Destination>94/Disabled/@value</Destination>
+              <Mapping>Enable/Disable Container from Question</Mapping>
+              <Mode>Expression</Mode>
+              <DynamicConfiguration />
+              <DefaultConfiguration value="True" />
+            </Action>
+            <Action>
+              <Type>Dynamic</Type>
+              <Description />
+              <ToolId value="97" />
+              <Expression>{{INPUT}}</Expression>
+              <Destination>94/Disabled/@value</Destination>
+              <Mapping>Enable/Disable Container from Question</Mapping>
+              <Mode>Expression</Mode>
+              <DynamicConfiguration />
+              <DefaultConfiguration value="True" />
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="109" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="False" />
+              <Destination>46/IncludeSubDirs/@value</Destination>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (5)</Name>
+          <ToolId value="5" />
+          <Questions>
+            <Question>
+              <Type>Label</Type>
+              <Description>Welcome to Can Tableau Prep Builder do that</Description>
+              <Name>Label (99)</Name>
+              <ToolId value="99" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Test Single Workflow</Description>
+              <Name>Radio Button (95)</Name>
+              <ToolId value="95" />
+              <Questions>
+                <Question>
+                  <Type>LabelGroup</Type>
+                  <Description />
+                  <Name>LabelGroup (103)</Name>
+                  <ToolId value="103" />
+                  <Questions>
+                    <Question>
+                      <Type>FileBrowse</Type>
+                      <Description>Select Workflow to Test</Description>
+                      <Name>File Browse (12)</Name>
+                      <ToolId value="12" />
+                      <SaveAs value="False" />
+                      <Mode>FileSpec</Mode>
+                      <FileSpec>All Files (*.*)|*.*</FileSpec>
+                    </Question>
+                  </Questions>
+                </Question>
+              </Questions>
+              <Default value="True" />
+              <Collapsable value="True" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Test Multiple Workflows</Description>
+              <Name>Radio Button (101)</Name>
+              <ToolId value="101" />
+              <Questions>
+                <Question>
+                  <Type>LabelGroup</Type>
+                  <Description />
+                  <Name>LabelGroup (102)</Name>
+                  <ToolId value="102" />
+                  <Questions>
+                    <Question>
+                      <Type>FolderBrowse</Type>
+                      <Description>Select Folder of Workflows</Description>
+                      <Name>Folder Browse (78)</Name>
+                      <ToolId value="78" />
+                    </Question>
+                    <Question>
+                      <Type>BooleanGroup</Type>
+                      <Description>Include SubDirectories</Description>
+                      <Name>Check Box (108)</Name>
+                      <ToolId value="108" />
+                      <Questions />
+                      <Default value="True" />
+                      <Collapsable value="True" />
+                    </Question>
+                  </Questions>
+                </Question>
+              </Questions>
+              <Default value="False" />
+              <Collapsable value="True" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Wizard</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="0" />
+      <MacroInputs />
+      <MacroOutputs />
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="True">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</Wiz_CustomGraphic>
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="82" Selected="True" />
+        <Tool ToolId="9" Selected="True" />
+        <Tool ToolId="105" Selected="True" />
+        <Tool ToolId="106" Selected="False" />
+        <Tool ToolId="127" Selected="False" />
+        <Tool ToolId="130" Selected="False" />
+        <Tool ToolId="144" Selected="True" />
+        <Tool ToolId="143" Selected="True" />
+        <Tool ToolId="147" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

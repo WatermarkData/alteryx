@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AlteryxDocument yxmdVer="2021.4">
+  <Nodes>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="5" />
+          <Fields>
+            <Field name="EnvID" />
+            <Field name="Environ" />
+            <Field name="URL" />
+            <Field name="Token" />
+          </Fields>
+          <Data>
+            <r>
+              <c>1</c>
+              <c>Sand</c>
+              <c>https://demo.sand.dev.blob.core.windows.net/invoices</c>
+              <c>sp=w&amp;st=2022-06-03T19:59:02Z&amp;se=2022-06-11T03:59:02Z=faketoken%3D</c>
+            </r>
+            <r>
+              <c>2</c>
+              <c>Dev</c>
+              <c>https://demo.dev.blob.core.windows.net/invoices</c>
+              <c>se=2023-06-30T21%3A03Z&amp;sp=w&amp;spr=https&amp;sv=2021-06-08&amp;sr=c&amp;sig=faketoken%3D</c>
+            </r>
+            <r>
+              <c>3</c>
+              <c>Test</c>
+              <c>https://demo.test.blob.core.windows.net/invoices</c>
+              <c>se=2023-06-30T21%3A06Z&amp;sp=w&amp;spr=https&amp;sv=2021-06-08&amp;sr=c&amp;sig=faketoken%3D</c>
+            </r>
+            <r>
+              <c>4</c>
+              <c>Stage</c>
+              <c>https://demo.staging.blob.core.windows.net/invoices</c>
+              <c>se=2023-06-30T21%3A07Z&amp;sp=w&amp;spr=https&amp;sv=2021-06-08&amp;sr=c&amp;sig=faketoken%3D</c>
+            </r>
+            <r>
+              <c>5</c>
+              <c>Prod</c>
+              <c>https://demo.prod.blob.core.windows.net/invoices</c>
+              <c>se=2023-06-30T21%3A09Z&amp;sp=w&amp;spr=https&amp;sv=2021-06-08&amp;sr=c&amp;sig=faketoken%3D</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="EnvID" source="TextInput:" type="Byte" />
+            <Field name="Environ" size="5" source="TextInput:" type="String" />
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="246" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>AzureKey</Name>
+          <Abbrev>K</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>K Output</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>EnvironmentSSPInvoiceAzureKeyMacro v.Demo</Name>
+      <Description />
+      <RootToolName>SSP Invoice Azure Key</RootToolName>
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author>Mark Thompson</Author>
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="415a1c16-9eab-4b17-bb5f-8773ac9c9600" />
+      <Telemetry>
+        <PreviousWorkflowId value="ccbd74e5-da77-46ec-a327-0e3e23aab84b" />
+        <OriginWorkflowId value="ccbd74e5-da77-46ec-a327-0e3e23aab84b" />
+      </Telemetry>
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (6)</Name>
+          <ToolId value="6" />
+          <Questions>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (7)</Description>
+              <Name>Macro Output (7)</Name>
+              <ToolId value="7" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools />
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

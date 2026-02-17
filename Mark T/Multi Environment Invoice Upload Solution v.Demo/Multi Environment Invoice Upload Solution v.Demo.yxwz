@@ -1,0 +1,1124 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2022.1">
+  <Nodes>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="942" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Allow</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Target_URL" selected="True" input="Target_" />
+                <SelectField field="Source_FileName" selected="True" input="Source_" />
+                <SelectField field="Target_Token" selected="True" input="Target_" />
+                <SelectField field="Source_Blob" selected="True" input="Source_" size="25000" />
+                <SelectField field="Source_Content-Length" selected="True" input="Source_" />
+                <SelectField field="Source_x-ms-date" selected="True" input="Source_" />
+                <SelectField field="Target_EnvID" selected="False" input="Target_" />
+                <SelectField field="Target_Environ" selected="False" input="Target_" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Combine file with URL SAS Token</AnnotationText>
+          <DefaultAnnotationText>Combine file with URL SAS Token</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+            <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+            <Field name="Content-Length" source="Directory:" type="Int64" />
+            <Field name="x-ms-date" source="Directory:" type="DateTime" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1074" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Replace([FileName],&quot; &quot;, &quot;_&quot;)" field="FileName" size="260" type="V_WString" />
+            <FormulaField expression="[URL]+&quot;/&quot;+[FileName]+&quot;?&quot;+[Token]" field="URLFileToken" size="255" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Replace space in file name
+Concatenate URL File Token</AnnotationText>
+          <DefaultAnnotationText>FileName = Replace([FileName]," ", "_")
+URLFileToken = [URL]+"/"+[FileName]+"?"+...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="FileName" size="260" source="Formula: Replace([FileName],&quot; &quot;, &quot;_&quot;)" type="V_WString" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+            <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+            <Field name="Content-Length" source="Directory:" type="Int64" />
+            <Field name="x-ms-date" source="Directory:" type="DateTime" />
+            <Field name="URLFileToken" size="255" source="Formula: [URL]+&quot;/&quot;+[FileName]+&quot;?&quot;+[Token]" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="738" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Environ</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2022-07-13 09:39:20</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>Stage</Operand>
+              <StartDate>2022-07-13 09:39:20</StartDate>
+              <EndDate>2022-07-13 09:39:20</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Environ] = "Stage"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="EnvID" source="TextInput:" type="Byte" />
+            <Field name="Environ" size="5" source="TextInput:" type="String" />
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="EnvID" source="TextInput:" type="Byte" />
+            <Field name="Environ" size="5" source="TextInput:" type="String" />
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="34">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.DropDownListBox.DropDown">
+        <Position x="150" y="54" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Drop Down (34)</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="35">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="750" y="162" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="438" y="162" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="44">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1206" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\MTHOMP~1\AppData\Local\Temp\Engine_26344_91423d1d06d74f4cbd999187b1a567fe_\Engine_11892_f097f77d847b4f7193a81b5104036325_.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="52">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="162" y="162" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="55">
+      <GuiSettings>
+        <Position x="618" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name>EnvironmentSSPInvoiceAzureKeyMacro v.Demo (50)</Name>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit>
+            <Dependency Path="_externals\1\EnvironmentSSPInvoiceAzureKeyMacro v.Demo.yxmc" Package="True" IsMacro="True" IsOutput="False" IsAlias="False" />
+          </Implicit>
+        </Dependencies>
+        <MetaInfo connection="AzureKey">
+          <RecordInfo>
+            <Field name="EnvID" source="TextInput:" type="Byte" />
+            <Field name="Environ" size="5" source="TextInput:" type="String" />
+            <Field name="URL" size="52" source="TextInput:" type="String" />
+            <Field name="Token" size="73" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings Macro="_externals\1\EnvironmentSSPInvoiceAzureKeyMacro v.Demo.yxmc" />
+    </Node>
+    <Node ToolID="57">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="569" y="365" width="346" height="225" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Convert to blob</Caption>
+          <Style TextColor="#314c4a" FillColor="#ffff80" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="3">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BlobInput.BlobInput">
+            <Position x="594" y="414" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FileName />
+              <ModifyMethod>Path</ModifyMethod>
+              <ModifyFilename_Field>FullPath</ModifyFilename_Field>
+              <ModifyFilename_StopOnError value="True" />
+              <SplitBlobs value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Info for blobs</AnnotationText>
+              <DefaultAnnotationText>Info for blobs</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: (Multiple Sources)" type="V_WString" />
+                <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBlobInput" />
+        </Node>
+        <Node ToolID="4">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BlobConvert.BlobConvert">
+            <Position x="702" y="414" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ToBlob value="True" />
+              <to_Field>FullPath</to_Field>
+              <to_Mode>Base64</to_Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Create Blob
+Use Base64</AnnotationText>
+              <DefaultAnnotationText><![CDATA[Create Blob
+Use ]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="2147483647" source="BlobConvert: Base64" type="Blob" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: (Multiple Sources)" type="V_WString" />
+                <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBlobConvert" />
+        </Node>
+        <Node ToolID="10">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="786" y="414" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="FullPath" selected="False" size="10000" />
+                <SelectField field="FileName" selected="True" />
+                <SelectField field="LastAccessTime" selected="True" rename="x-ms-date" />
+                <SelectField field="Size" selected="True" rename="Content-Length" />
+                <SelectField field="Blob" selected="True" size="25000" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText><![CDATA[Remove Unnecessary Fields
+Rename for fields for download tool
+]]></AnnotationText>
+              <DefaultAnnotationText><![CDATA[Remove Unnecessary Fields
+Rename for fields for download tool]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="x-ms-date" source="Directory:" type="DateTime" />
+                <Field name="Content-Length" source="Directory:" type="Int64" />
+                <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="56">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="29" y="305" width="516" height="309" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Capture Correct Files</Caption>
+          <Style TextColor="#314c4a" FillColor="#80ffff" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="1">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+            <Position x="54" y="498" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Directory>C:\Users\mthompson\Documents\Alteryx\Mark T\Multi Environment Invoice Upload Solution v.Demo\Bills\Prod Bills</Directory>
+              <FileSpec>*.PDF</FileSpec>
+              <IncludeSubDirs value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Capture files meta info</AnnotationText>
+              <DefaultAnnotationText>dir C:\Users\mthompson\Documents\Alteryx\Mark T\Multi Environment Invoice Upload Solution v.Demo\Bills\Prod Bills\*.PDF</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+        </Node>
+        <Node ToolID="41">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+            <Position x="54" y="354" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Directory>C:\Users\mthompson\Documents\Alteryx\Mark T\Multi Environment Invoice Upload Solution v.Demo\Bills\Fake Bills</Directory>
+              <FileSpec>*.jpg</FileSpec>
+              <IncludeSubDirs value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Capture files meta info</AnnotationText>
+              <DefaultAnnotationText>dir C:\Users\mthompson\Documents\Alteryx\Mark T\Multi Environment Invoice Upload Solution v.Demo\Bills\Fake Bills\*.jpg</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+        </Node>
+        <Node ToolID="42">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="150" y="354" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="'Test'" field="Environ" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Environ = 'Test'
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: 'Test'" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="45">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="150" y="498" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="'Prod'" field="Environ" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Environ = 'Prod'
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: 'Prod'" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="47">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="342" y="426" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: (Multiple Sources)" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="54">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="246" y="354" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>!=</Operator>
+                <Field>Environ</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2022-07-13 10:01:02</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>Prod</Operand>
+                  <StartDate>2022-07-13 10:01:02</StartDate>
+                  <EndDate>2022-07-13 10:01:02</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Environ] != "Prod"</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: 'Test'" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: 'Test'" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="46">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="414" y="426" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>Environ</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2022-07-13 09:33:24</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>Test</Operand>
+                  <StartDate>2022-07-13 09:33:24</StartDate>
+                  <EndDate>2022-07-13 09:33:24</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Environ] = "Test"</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: (Multiple Sources)" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="FullPath" size="32767" source="Directory:" type="V_WString" />
+                <Field name="Directory" size="32767" source="Directory:" type="V_WString" />
+                <Field name="FileName" size="260" source="Directory:" type="V_WString" />
+                <Field name="ShortFileName" size="14" source="Directory:" type="V_WString" />
+                <Field name="CreationTime" source="Directory:" type="DateTime" />
+                <Field name="LastAccessTime" source="Directory:" type="DateTime" />
+                <Field name="LastWriteTime" source="Directory:" type="DateTime" />
+                <Field name="Size" source="Directory:" type="Int64" />
+                <Field name="AttributeArchive" source="Directory:" type="Bool" />
+                <Field name="AttributeCompressed" source="Directory:" type="Bool" />
+                <Field name="AttributeEncrypted" source="Directory:" type="Bool" />
+                <Field name="AttributeHidden" source="Directory:" type="Bool" />
+                <Field name="AttributeNormal" source="Directory:" type="Bool" />
+                <Field name="AttributeOffline" source="Directory:" type="Bool" />
+                <Field name="AttributeReadonly" source="Directory:" type="Bool" />
+                <Field name="AttributeReparsePoint" source="Directory:" type="Bool" />
+                <Field name="AttributeSparseFile" source="Directory:" type="Bool" />
+                <Field name="AttributeSystem" source="Directory:" type="Bool" />
+                <Field name="AttributeTemporary" source="Directory:" type="Bool" />
+                <Field name="Environ" size="1073741823" source="Formula: (Multiple Sources)" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="43">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="1217" y="353" width="217" height="195" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Send to AZURE</Caption>
+          <Style TextColor="#314c4a" FillColor="#80ff80" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="8">
+          <GuiSettings Plugin="AlteryxConnectorGui.Download.Download">
+            <Position x="1242" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <URLField>URLFileToken</URLField>
+              <OutputMode>Blob</OutputMode>
+              <EncodeURLs value="False" />
+              <Headers>
+                <NameValues>
+                  <Item name="x-ms-date" value="" />
+                  <Item name="Content-Type" value="application/pdf" />
+                  <Item name="x-ms-blob-type" value="BlockBlob" />
+                  <Item name="Transfer-Encoding" value="" />
+                  <Item name="x-ms-blob-content-type" value="application/pdf" />
+                  <Item name="Content-Length" value="" />
+                </NameValues>
+                <Fields orderChanged="False">
+                  <Field name="Content-Length" />
+                  <Field name="x-ms-date" />
+                  <Field name="URL" selected="False" />
+                  <Field name="FileName" selected="False" />
+                  <Field name="Token" selected="False" />
+                  <Field name="URLFileToken" selected="False" />
+                  <Field name="*Unknown" selected="False" />
+                </Fields>
+              </Headers>
+              <Payload>
+                <HTTPAction>PUT</HTTPAction>
+                <QueryStringBodyMode>Field</QueryStringBodyMode>
+                <Field>Blob</Field>
+              </Payload>
+              <numConnections>2</numConnections>
+              <Timeout>600</Timeout>
+              <EnableRPM value="False" />
+              <Password />
+              <UserName />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Move from Directory to 
+Azure Secure Container</AnnotationText>
+              <DefaultAnnotationText>Move from Directory to 
+Azure Secure Container</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="URL" size="52" source="TextInput:" type="String" />
+                <Field name="FileName" size="260" source="Formula: Replace([FileName],&quot; &quot;, &quot;_&quot;)" type="V_WString" />
+                <Field name="Token" size="73" source="TextInput:" type="String" />
+                <Field name="Blob" size="2147483647" source="BlobInput: " type="Blob" />
+                <Field name="Content-Length" source="Directory:" type="Int64" />
+                <Field name="x-ms-date" source="Directory:" type="DateTime" />
+                <Field name="URLFileToken" size="255" source="Formula: [URL]+&quot;/&quot;+[FileName]+&quot;?&quot;+[Token]" type="String" />
+                <Field name="DownloadData" size="2147483647" source="Download" type="Blob" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxConnectorEngine.dll" EngineDllEntryPoint="AlteryxDownload" />
+        </Node>
+        <Node ToolID="11">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1350" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\A1628438\AppData\Local\Temp\Engine_25372_6bc6e6bbea5e42988e29109ccec29f3f_\Engine_22436_49f2544b63ca4af6901ff2a64292d49c_.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="32" Connection="True" />
+      <Destination ToolID="7" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="7" Connection="Source" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="34" Connection="Question" />
+      <Destination ToolID="35" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="34" Connection="Question" />
+      <Destination ToolID="40" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="34" Connection="Question" />
+      <Destination ToolID="52" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="35" Connection="Action" />
+      <Destination ToolID="32" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="AzureKey" />
+      <Destination ToolID="32" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="40" Connection="Action" />
+      <Destination ToolID="46" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Output" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="52" Connection="Action" />
+      <Destination ToolID="42" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Output" />
+      <Destination ToolID="42" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="45" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="42" Connection="Output" />
+      <Destination ToolID="54" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="45" Connection="Output" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="54" Connection="True" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="True" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Drop Down (34)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Multi Environment Invoice Upload Solution v.Demo</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="54e02dfd-178e-4bd5-8269-1abd162a49ab" />
+      <Telemetry>
+        <PreviousWorkflowId value="7c2db858-6617-4170-a36a-ceb5d2c3bfed" />
+        <OriginWorkflowId value="7c2db858-6617-4170-a36a-ceb5d2c3bfed" />
+      </Telemetry>
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="35" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>Stage</ReplaceText>
+              <Destination>32/Simple/Operands/Operand</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="40" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>Test</ReplaceText>
+              <Destination>46/Simple/Operands/Operand</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="52" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>'Test'</ReplaceText>
+              <Destination>42/FormulaFields/FormulaField/@expression</Destination>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Please Answer below</Description>
+          <Name>Tab (33)</Name>
+          <ToolId value="33" />
+          <Questions>
+            <Question>
+              <Type>ListBox</Type>
+              <Description>Pick Environment</Description>
+              <Name>Drop Down (34)</Name>
+              <ToolId value="34" />
+              <Multiple value="False" />
+              <Default />
+              <Mode>Manual</Mode>
+              <Manual_Values><![CDATA[Sand
+Dev
+Test
+Stage
+Prod
+]]></Manual_Values>
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Wizard</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="0" />
+      <MacroInputs />
+      <MacroOutputs />
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="11" Selected="False" />
+        <Tool ToolId="44" Selected="False" />
+        <Tool ToolId="55" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
